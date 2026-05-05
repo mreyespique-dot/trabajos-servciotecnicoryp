@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ops-flow · gestión de trabajos</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #0b1020;
+        --panel: #121833;
+        --text: #e8ecf8;
+        --muted: #9aa3c2;
+        --accent: #6ea8fe;
+        --border: #232a4d;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+        background:
+          radial-gradient(1200px 600px at 80% -10%, rgba(110,168,254,0.18), transparent 60%),
+          radial-gradient(900px 500px at -10% 110%, rgba(168,110,254,0.18), transparent 60%),
+          var(--bg);
+        color: var(--text);
+        display: grid;
+        place-items: center;
+        padding: 24px;
+      }
+      main {
+        width: min(720px, 100%);
+        background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0)) , var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 36px 32px;
+        box-shadow: 0 30px 60px -30px rgba(0,0,0,0.6);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(24px, 3.4vw, 32px);
+        letter-spacing: 0.2px;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--accent);
+        background: rgba(110,168,254,0.12);
+        border: 1px solid rgba(110,168,254,0.35);
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 18px;
+      }
+      p { color: var(--muted); line-height: 1.6; margin: 8px 0; }
+      ul { color: var(--muted); line-height: 1.7; }
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        background: rgba(255,255,255,0.06);
+        padding: 2px 6px;
+        border-radius: 6px;
+        color: var(--text);
+      }
+      footer {
+        margin-top: 24px;
+        font-size: 12px;
+        color: var(--muted);
+        border-top: 1px dashed var(--border);
+        padding-top: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="tag">Sitio publicado</span>
+      <h1>ops-flow · gestión de trabajos</h1>
+      <p>El sitio se ha desplegado correctamente en Netlify. Este es un marcador de posición porque el archivo HTML de la aplicación todavía no está en el repositorio.</p>
+      <p>Para publicar la aplicación real:</p>
+      <ul>
+        <li>Sube el archivo <code>asignacion-trabajos_2.html</code> al repositorio.</li>
+        <li>Renómbralo a <code>index.html</code> (o añade una redirección) para que se sirva como página principal.</li>
+        <li>Vuelve a desplegar para reemplazar esta página por la aplicación.</li>
+      </ul>
+      <footer>El acceso directo de Windows incluido en el repositorio apunta a un archivo local en el equipo del autor y no contiene HTML, por lo que no puede publicarse tal cual.</footer>
+    </main>
+  </body>
+</html>
